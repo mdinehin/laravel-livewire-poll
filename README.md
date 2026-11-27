@@ -10,7 +10,7 @@
 <a href="https://github.com/mdinehin/laravel-livewire-poll/actions/workflows/tests.yml"><img src="https://github.com/mdinehin/laravel-livewire-poll/workflows/Tests/badge.svg" alt="Tests"></a>
 <a href="https://github.com/mdinehin/laravel-livewire-poll/actions/workflows/coding-standards.yml"><img src="https://github.com/mdinehin/laravel-livewire-poll/actions/workflows/coding-standards.yml/badge.svg" alt="Coding Standards"></a>
 
-An interactive polling application built with Laravel 13 and Livewire 4. The application is designed to deliver an accessible and straightforward user experience with real-time input processing, instant inline validation, and a sleek, responsive user interface.
+An interactive polling application built with Livewire. The application is designed to deliver an accessible and straightforward user experience with real-time input processing, instant inline validation, and a sleek, responsive user interface.
 
 ## Preview
 
